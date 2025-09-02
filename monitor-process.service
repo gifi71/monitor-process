@@ -1,0 +1,6 @@
+[Unit]
+Description=Monitor process job
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/monitor-process.sh
